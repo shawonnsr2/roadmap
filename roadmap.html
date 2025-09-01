@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>১০ জনের টিমের অনলাইন সেলস রোডম্যাপ — NSR Studio</title>
+  <meta name="description" content="অনলাইনে ১০ জনের টিম নিয়ে পণ্য বিক্রির জন্য সম্পূর্ণ রোডম্যাপ, টিম স্ট্রাকচার, দৈনিক কাজ, টাইমলাইন ও SOP সহ একটি এক-পেজ এইচটিএমএল টেমপ্লেট।" />
+  <style>
+    :root{
+      --bg:#0b1020; --card:#111734; --muted:#99a1c2; --text:#e9ecff; --brand:#6aa4ff; --brand2:#8ef0d6; --accent:#ffd36a; --danger:#ff6b6b;
+      --ring: 0 0 0 3px rgba(106,164,255,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0a0f1f 0%, #0b1020 40%, #0b1020 100%);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(160%) blur(8px);background:rgba(11,16,32,.6);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800}
+    .logo-badge{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#081222;font-weight:900}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.04);color:var(--text);cursor:pointer;transition:.2s}
+    .btn:hover{transform:translateY(-1px);box-shadow:var(--ring)}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#0d1228;border-color:transparent;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:40px 24px}
+    .hero .title{font-size:40px;line-height:1.1;margin:10px 0}
+    .hero .subtitle{color:var(--muted);font-size:16px}
+    .hero .card{background:radial-gradient(1200px 400px at 0% 0%, rgba(106,164,255,.12), transparent 60%), var(--card);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:18px}
+    .kpigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+    .kpi{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);border-radius:14px;padding:14px}
+    .kpi b{font-size:20px}
+
+    .section{margin:24px 0}
+    .section h2{font-size:26px;margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:16px}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(106,164,255,.12);border:1px solid rgba(106,164,255,.35);color:#beddff;font-weight:600;margin-right:6px;margin-bottom:6px}
+
+    .timeline{position:relative;padding-left:20px}
+    .timeline:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(var(--brand),transparent)}
+    .step{position:relative;margin:12px 0;padding:12px 12px 12px 16px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .step:before{content:"";position:absolute;left:-5px;top:16px;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 4px rgba(106,164,255,.2)}
+
+    .table{width:100%;border-collapse:separate;border-spacing:0 8px}
+    .table thead th{font-size:13px;color:var(--muted);text-align:left;padding:8px}
+    .table tbody td{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);padding:10px;border-right:none}
+    .table tbody td:first-child{border-radius:12px 0 0 12px}
+    .table tbody td:last-child{border-right:1px solid rgba(255,255,255,.08);border-radius:0 12px 12px 0}
+
+    details{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px}
+    summary{cursor:pointer;font-weight:700}
+
+    footer{padding:28px 24px;color:var(--muted);border-top:1px solid rgba(255,255,255,.08);margin-top:28px}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .kpigrid{grid-template-columns:1fr 1fr 1fr}
+    }
+    @media (max-width: 640px){
+      .grid{grid-template-columns:1fr}
+      .kpigrid{grid-template-columns:1fr 1fr}
+      .hero .title{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav container">
+      <div class="logo">
+        <div class="logo-badge">NS</div>
+        <div>NSR Studio • Online Sales</div>
+      </div>
+      <nav style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="#team">টিম</a>
+        <a class="btn" href="#roadmap">রোডম্যাপ</a>
+        <a class="btn" href="#tasks">ডেইলি টাস্ক</a>
+        <a class="btn primary" href="#01967487701">যোগাযোগ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div>
+      <span class="tag">১০ জনের টিম</span> <span class="tag">ই-কমার্স</span> <span class="tag">ফেসবুক • ইনস্টাগ্রাম • ওয়েব</span>
+      <h1 class="title">অনলাইনে পণ্য সেলসের জন্য <span style="background:linear-gradient(135deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent">প্রস্তুত এক-পেজ প্ল্যান</span></h1>
+      <p class="subtitle">এই টেমপ্লেটে আছে টিম স্ট্রাকচার, টাইমলাইন, দৈনিক কাজ, পলিসি ও SOP— যাতে আজ থেকেই কাজ শুরু করতে পারেন।</p>
+      <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+        <a class="btn primary" href="#roadmap">রোডম্যাপ দেখুন</a>
+        <a class="btn" href="#team">টিম স্ট্রাকচার</a>
+      </div>
+      <div class="kpigrid">
+        <div class="kpi"><div class="muted">প্রথম মাসের লক্ষ্য</div><b>৫০+ সেল</b></div>
+        <div class="kpi"><div class="muted">৩ মাসে</div><b>৩০০+ সেল</b></div>
+        <div class="kpi"><div class="muted">ফলোয়ার</div><b>২–৩k+</b></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="margin:6px 0 10px">দ্রুত চেকলিস্ট</h3>
+      <ul class="muted" style="margin:0;padding-left:18px;line-height:1.7">
+        <li>প্রোডাক্ট নির্বাচন + প্রাইসিং</li>
+        <li>Facebook Page/IG Shop সেটআপ</li>
+        <li>লোগো/ব্র্যান্ডিং + ব্যানার</li>
+        <li>ডেলিভারি চার্জ নীতি</li>
+        <li>কাস্টমার রিপ্লাই টেমপ্লেট</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="section container">
+    <h2>টিম স্ট্রাকচার (১০ জন)</h2>
+    <p class="muted">কাজ ভাগ করলে গতি বাড়ে। নিচে ভূমিকা ও মূল দায়িত্ব দেওয়া হলো।</p>
+    <div class="grid">
+      <div class="card"><b>১) টিম লিড</b><div class="muted">ম্যানেজমেন্ট, KPI, ডিসিশন</div></div>
+      <div class="card"><b>২) সোর্সিং ম্যানেজার</b><div class="muted">পাইকারি ক্রয়, কস্টিং</div></div>
+      <div class="card"><b>৩) কনটেন্ট ক্রিয়েটর (১)</b><div class="muted">ফটোশুট, থাম্বনেইল</div></div>
+      <div class="card"><b>৪) কনটেন্ট ক্রিয়েটর (২)</b><div class="muted">ভিডিও/রিলস, স্ক্রিপ্ট</div></div>
+      <div class="card"><b>৫) সোশ্যাল মিডিয়া ম্যানেজার (১)</b><div class="muted">পোস্টিং, ক্যালেন্ডার</div></div>
+      <div class="card"><b>৬) সোশ্যাল মিডিয়া ম্যানেজার (২)</b><div class="muted">কমিউনিটি, ইনবক্স</div></div>
+      <div class="card"><b>৭) সেলস এক্সেকিউটিভ (১)</b><div class="muted">অর্ডার কনফার্ম</div></div>
+      <div class="card"><b>৮) সেলস এক্সেকিউটিভ (২)</b><div class="muted">আপসেল/ক্রস-সেল</div></div>
+      <div class="card"><b>৯) ইনভেন্টরি/ডেলিভারি</b><div class="muted">স্টক, কুরিয়ার</div></div>
+      <div class="card"><b>১০) কাস্টমার সাপোর্ট</b><div class="muted">রিভিউ, রিটার্ন</div></div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="section container">
+    <h2>টাইমলাইন রোডম্যাপ</h2>
+    <div class="timeline">
+      <div class="step"><b>Week 1–2: ব্র্যান্ডিং ও সেটআপ</b><div class="muted">পেজ/শপ, লোগো, ব্যানার, ডেলিভারি নীতি, প্রাইসিং</div></div>
+      <div class="step"><b>Week 3–4: কনটেন্ট + টেস্ট সেলস</b><div class="muted">৫–১০টি প্রোডাক্ট, অর্গানিক পোস্ট + হালকা বুস্ট</div></div>
+      <div class="step"><b>Month 2: স্কেলিং</b><div class="muted">ভিডিও/UGC, FB Ads, ইনফ্লুয়েন্সার, গ্রুপ বিল্ড</div></div>
+      <div class="step"><b>Month 3+: ট্রাস্ট ও এক্সপ্যানশন</b><div class="muted">রিভিউ/রিল, ওয়েবসাইট, নতুন ক্যাটাগরি</div></div>
+    </div>
+  </section>
+
+  <section id="tasks" class="section container">
+    <h2>ডেইলি টাস্ক (স্যাম্পল)</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>ভূমিকা</th>
+          <th>সকাল</th>
+          <th>দুপুর</th>
+          <th>সন্ধ্যা</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>কনটেন্ট টিম</td>
+          <td>ফটো/ভিডিও শুট</td>
+          <td>এডিট + থাম্ব</td>
+          <td>১টা পোস্ট/রিল</td>
+        </tr>
+        <tr>
+          <td>সোশ্যাল মিডিয়া</td>
+          <td>ইনবক্স রিপ্লাই টেমপ্লেট</td>
+          <td>পোস্ট শিডিউল</td>
+          <td>লাইভ/কমেন্ট মডারেশন</td>
+        </tr>
+        <tr>
+          <td>সেলস</td>
+          <td>লিড লিস্ট আপডেট</td>
+          <td>অর্ডার কনফার্ম</td>
+          <td>আপসেল মেসেজ</td>
+        </tr>
+        <tr>
+          <td>ডেলিভারি/ইনভেন্টরি</td>
+          <td>স্টক চেক</td>
+          <td>পার্সেল হ্যান্ডওভার</td>
+          <td>ডেলিভারি স্ট্যাটাস</td>
+        </tr>
+        <tr>
+          <td>সাপোর্ট</td>
+          <td>রিটার্ন/ইস্যু লগ</td>
+          <td>ফিডব্যাক কল</td>
+          <td>রিভিউ কালেক্ট</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section container">
+    <h2>SOP / পলিসি (শর্ট)</h2>
+    <div class="grid">
+      <div class="card">
+        <b>ডেলিভারি ফি</b>
+        <p class="muted">সিটি: ৳৬০–১২০ • আউটসাইড: ৳১২০–১৫০ (কুরিয়ার ভেদে)</p>
+      </div>
+      <div class="card">
+        <b>রিটার্ন নীতি</b>
+        <p class="muted">ভুল/ডিফেক্ট হলে ৩ দিনের মধ্যে রিপ্লেস/রিফান্ড</p>
+      </div>
+      <div class="card">
+        <b>পেমেন্ট</b>
+        <p class="muted">COD, bKash/Nagad, ব্যাংক ট্রান্সফার</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <h2>FAQ</h2>
+    <div class="grid">
+      <details class="card"><summary>কিভাবে কাস্টমাইজ করবো?</summary><p class="muted">এইচটিএমএল ফাইলের মধ্যে টেক্সট/রং/সেকশনগুলো এডিট করুন। লোগো টেক্সট "NSR Studio" পরিবর্তন করে নিজস্ব নাম দিন।</p></details>
+      <details class="card"><summary>ওয়েবসাইটে হোস্ট কীভাবে দেব?</summary><p class="muted">GitHub Pages/Netlify এ ফ্রি হোস্ট করতে পারেন। ডোমেইন থাকলে কানেক্ট করুন।</p></details>
+      <details class="card"><summary>অ্যাড টেমপ্লেট/কপি কি পাবো?</summary><p class="muted">আমাদের সাথে কথা বলুন—আপনার প্রোডাক্ট অনুযায়ী ৫–৭টি রেডিমেড কপি দিয়ে দেব।</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>যোগাযোগ</h2>
+    <div class="card">
+      <form onsubmit="event.preventDefault(); alert('ধন্যবাদ! আমরা শীঘ্রই যোগাযোগ করবো।')">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <label>নাম<br><input required placeholder="আপনার নাম" style="width:100%;padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1430;color:var(--text)"></label>
+          <label>মোবাইল<br><input required placeholder="01XXXXXXXXX" style="width:100%;padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1430;color:var(--text)"></label>
+        </div>
+        <label style="display:block;margin-top:10px">মেসেজ<br><textarea rows="4" placeholder="আপনার প্রয়োজন লিখুন" style="width:100%;padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1430;color:var(--text)"></textarea></label>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn primary" type="submit">সাবমিট</button>
+          <a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'})">উপরে যান</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="container">
+    © <span id="y"></span> NSR Studio — “Sell Smart, Grow Fast.”
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
